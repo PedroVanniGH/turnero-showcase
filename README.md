@@ -10,6 +10,18 @@ Proyecto en equipo para la materia **Programación Orientada a Objetos** — Ing
 
 ---
 
+## Capturas
+
+**Panel del administrador:** turnos con filtros por estado, profesional y fecha, y gestión de usuarios y profesionales.
+
+![Panel del administrador](capturas/turnero-admin.png)
+
+| Panel del usuario: horarios libres calculados | Panel del profesional: servicios y turnos |
+| :-: | :-: |
+| ![Panel del usuario](capturas/turnero-usuario.png) | ![Panel del profesional](capturas/turnero-profesional.png) |
+
+---
+
 ## Qué hace
 
 **Administrador:** ve todos los turnos, los crea, edita y cancela, filtra por estado, profesional o fecha, y activa o desactiva usuarios y profesionales sin borrar su historial.
